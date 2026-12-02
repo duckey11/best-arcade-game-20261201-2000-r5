@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":false,"module":"ESNext","moduleResolution":"Bundler","outDir":"/tmp/ember-build","rootDir":".","skipLibCheck":true,"sourceMap":false,"strict":true,"target":"ES2022"},"include":["game/src/**/*.ts","tools/**/*.ts"]}
