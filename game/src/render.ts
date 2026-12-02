@@ -433,7 +433,7 @@ export function drawTitle(ctx: CanvasRenderingContext2D, g: GameState): void {
     [
       'A lantern moth rides the wind. You only steer between three lanes.',
       'Score flows from the first second: +25 every second just for staying alive.',
-      'Ember motes drift in every lane and are pulled to you by magnet.',
+      'Ember motes shimmer in every lane and are pulled to you by magnet.',
       'Each mote is worth 50 x your combo. Ten motes in a row raise the combo.',
       'Ember-fiends drift in from the right. One lane is always left open.',
       'Fly through a Storm Warden\'s weak rings 3 times to defeat it.',
